@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T23:14:02.955Z",
+  "updatedAt": "2026-12-06T03:56:27.875Z",
   "sources": [
     {
       "id": "dealabs",
@@ -8,7 +8,7 @@
       "url": "https://www.dealabs.com/rss",
       "status": "ok",
       "count": 30,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
       "id": "dealabs-phones",
@@ -16,7 +16,7 @@
       "url": "https://www.dealabs.com/rss/groupe/telephonie",
       "status": "ok",
       "count": 30,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
       "id": "dealabs-gaming",
@@ -24,7 +24,7 @@
       "url": "https://www.dealabs.com/rss/groupe/consoles-jeux-video",
       "status": "ok",
       "count": 30,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
       "id": "dealabs-tech",
@@ -32,230 +32,863 @@
       "url": "https://www.dealabs.com/rss/groupe/high-tech",
       "status": "ok",
       "count": 30,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
       "id": "sony-wh1000xm5-black",
       "name": "Rebuy · Sony WH-1000XM5 noir · comme neuf",
       "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/sony-wh-1000xm5-noir_12553215",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "status": "error",
+      "error": "HTTP 429",
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
       "id": "nintendo-switch-oled-white",
       "name": "Rebuy · Switch OLED blanche standard · comme neuve",
       "url": "https://www.rebuy.fr/vendre/nintendo-switch/nintendo-switch-oled-64-go-incl-une-manette-blanc-et-blanc-blanc_12261899",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "status": "error",
+      "error": "HTTP 429",
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
       "id": "apple-airpods-pro2-usbc",
       "name": "Rebuy · AirPods Pro 2 USB-C complets · comme neufs",
       "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/apple-airpods-pro-2-avec-boitier-magsafe-usb-c-blanc_15189654",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "status": "error",
+      "error": "HTTP 429",
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
       "id": "sony-ps5-slim-1tb-disc-cfi2016",
       "name": "Rebuy · PS5 Slim disque 1 To CFI-2016 · comme neuve",
       "url": "https://www.rebuy.fr/vendre/playstation-5/sony-playstation-5-slim-1-to-edition-disque-incl-manette-sans-fil-dualsense-blanc_15358283",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "status": "error",
+      "error": "HTTP 429",
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
       "id": "sony-dualsense-white-standard",
       "name": "Easy Cash · DualSense blanche standard · bon état",
       "url": "https://prix.easycash.fr/vendez/fiche-produit/Acc.%20de%20jeux%20vid%C3%A9o/PlayStation%205%20%28PS5%29/Manette/OUI/Blanc/Acc.%20de%20jeux%20vid%C3%A9o%20SONY%20Manette%20Sans%20Fil%20DualSense%20Blanc%20PS5?id=004487175&grade=B",
-      "status": "error",
-      "error": "HTTP 403",
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "status": "ok",
+      "count": 1,
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
       "id": "sony-dualsense-blue-standard",
       "name": "Easy Cash · DualSense bleue standard · bon état",
       "url": "https://prix.easycash.fr/vendez/fiche-produit/Acc.%20de%20jeux%20vid%C3%A9o/PlayStation%205%20%28PS5%29/Manette/OUI/Bleu/Acc.%20de%20jeux%20vid%C3%A9o%20SONY%20Manette%20Sans%20Fil%20DualSense%20Bleu%20PS5?grade=B&id=005116764",
+      "status": "ok",
+      "count": 1,
+      "checkedAt": "2026-12-06T03:56:27.875Z"
+    },
+    {
+      "id": "discovery-google|pixel 10a|128|black",
+      "name": "Rebuy · recherche automatique · google pixel 10a 128 Go",
       "status": "error",
-      "error": "HTTP 403",
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "error": "HTTP 429",
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
-      "id": "rebuy-auto-6a4b93a5b131cf6f70d1",
-      "name": "Rebuy · recherche automatique · Google Pixel 10a Dual SIM 128 Go noir volcanique",
-      "url": "https://www.rebuy.fr/vendre/mobile/google-pixel-10a-dual-sim-128-go-noir-volcanique_22238998",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "id": "discovery-google|pixel 10 pro|128|beige",
+      "name": "Rebuy · recherche automatique · google pixel 10 pro 128 Go",
+      "status": "error",
+      "error": "HTTP 429",
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     },
     {
-      "id": "rebuy-auto-f17998487e5ba6338f01",
-      "name": "Rebuy · recherche automatique · Samsung Galaxy S25 Dual SIM 256 Go gris",
-      "url": "https://www.rebuy.fr/vendre/mobile/samsung-galaxy-s25-dual-sim-256-go-gris_15586575",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-05T23:14:02.955Z"
+      "id": "discovery-samsung|galaxy s25|256|grey",
+      "name": "Rebuy · recherche automatique · samsung galaxy s25 256 Go",
+      "status": "error",
+      "error": "HTTP 429",
+      "checkedAt": "2026-12-06T03:56:27.875Z"
     }
   ],
   "referencePrices": [
     {
       "type": "buyback",
-      "provider": "Rebuy",
-      "productKey": "sony-wh1000xm5-black",
-      "price": 38.85,
-      "grade": "A1",
-      "conditionPrices": {
-        "A1": 38.85,
-        "A2": 34.27,
-        "A3": 28.54,
-        "A4": 20.91
-      },
+      "provider": "Easy Cash",
+      "productKey": "sony-dualsense-white-standard",
+      "price": 24,
       "currency": "EUR",
       "country": "FR",
-      "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/sony-wh-1000xm5-noir_12553215",
-      "title": "Sony WH-1000XM5 noir",
+      "url": "https://prix.easycash.fr/vendez/fiche-produit/Acc.%20de%20jeux%20vid%C3%A9o/PlayStation%205%20%28PS5%29/Manette/OUI/Blanc/Acc.%20de%20jeux%20vid%C3%A9o%20SONY%20Manette%20Sans%20Fil%20DualSense%20Blanc%20PS5?id=004487175&grade=B",
+      "title": "Acc. de jeux vidéo SONY Manette Sans Fil DualSense Blanc PS5",
       "titleVerified": true,
-      "observedAt": "2026-12-05T23:14:02.955Z",
-      "freeShipping": false,
-      "assumptions": [
-        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions)."
-      ]
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "freeShipping": false
     },
     {
       "type": "buyback",
-      "provider": "Rebuy",
-      "productKey": "nintendo-switch-oled-white",
-      "price": 128.67,
-      "grade": "A1",
-      "conditionPrices": {
-        "A1": 128.67,
-        "A2": 118.89,
-        "A3": 109.11,
-        "A4": 76.11
-      },
+      "provider": "Easy Cash",
+      "productKey": "sony-dualsense-blue-standard",
+      "price": 28,
       "currency": "EUR",
       "country": "FR",
-      "url": "https://www.rebuy.fr/vendre/nintendo-switch/nintendo-switch-oled-64-go-incl-une-manette-blanc-et-blanc-blanc_12261899",
-      "title": "Nintendo Switch OLED 64 Go [incl. une manette blanc et blanc] blanc",
+      "url": "https://prix.easycash.fr/vendez/fiche-produit/Acc.%20de%20jeux%20vid%C3%A9o/PlayStation%205%20%28PS5%29/Manette/OUI/Bleu/Acc.%20de%20jeux%20vid%C3%A9o%20SONY%20Manette%20Sans%20Fil%20DualSense%20Bleu%20PS5?grade=B&id=005116764",
+      "title": "Acc. de jeux vidéo SONY Manette Sans Fil DualSense Bleu PS5",
       "titleVerified": true,
-      "observedAt": "2026-12-05T23:14:02.955Z",
-      "freeShipping": false,
-      "assumptions": [
-        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions)."
-      ]
-    },
-    {
-      "type": "buyback",
-      "provider": "Rebuy",
-      "productKey": "apple-airpods-pro2-usbc",
-      "price": 12.52,
-      "grade": "A1",
-      "conditionPrices": {
-        "A1": 12.52,
-        "A2": 11.54,
-        "A3": 9.86,
-        "A4": 6.21
-      },
-      "currency": "EUR",
-      "country": "FR",
-      "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/apple-airpods-pro-2-avec-boitier-magsafe-usb-c-blanc_15189654",
-      "title": "Apple AirPods Pro 2 [avec boitier MagSafe USB-C] blanc",
-      "titleVerified": true,
-      "observedAt": "2026-12-05T23:14:02.955Z",
-      "freeShipping": false,
-      "assumptions": [
-        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions)."
-      ]
-    },
-    {
-      "type": "buyback",
-      "provider": "Rebuy",
-      "productKey": "sony-ps5-slim-1tb-disc-cfi2016",
-      "price": 494.83,
-      "grade": "A1",
-      "conditionPrices": {
-        "A1": 494.83,
-        "A2": 470.85,
-        "A3": 442.07,
-        "A4": 302.98
-      },
-      "currency": "EUR",
-      "country": "FR",
-      "url": "https://www.rebuy.fr/vendre/playstation-5/sony-playstation-5-slim-1-to-edition-disque-incl-manette-sans-fil-dualsense-blanc_15358283",
-      "title": "Sony PlayStation 5 slim 1 To [Édition disque incl. manette sans fil DualSense] blanc",
-      "titleVerified": true,
-      "observedAt": "2026-12-05T23:14:02.955Z",
-      "freeShipping": false,
-      "assumptions": [
-        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
-        "Console avec DualSense blanche d’origine, câble USB, alimentation d’origine, HDMI 2.1 et pieds horizontaux. Questionnaire vérifié le 25/09/2026 ; aucun produit mis en vente."
-      ]
-    },
-    {
-      "type": "buyback",
-      "provider": "Rebuy",
-      "productKey": "rebuy-auto-6a4b93a5b131cf6f70d1",
-      "price": 255.53,
-      "grade": "A1",
-      "conditionPrices": {
-        "A1": 255.53,
-        "A2": 238.48,
-        "A3": 201.95,
-        "A4": 126.45
-      },
-      "currency": "EUR",
-      "country": "FR",
-      "url": "https://www.rebuy.fr/vendre/mobile/google-pixel-10a-dual-sim-128-go-noir-volcanique_22238998",
-      "title": "Google Pixel 10a Dual SIM 128 Go noir volcanique",
-      "titleVerified": true,
-      "observedAt": "2026-12-05T23:14:02.955Z",
-      "freeShipping": false,
-      "assumptions": [
-        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
-        "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat."
-      ]
-    },
-    {
-      "type": "buyback",
-      "provider": "Rebuy",
-      "productKey": "rebuy-auto-f17998487e5ba6338f01",
-      "price": 416.09,
-      "grade": "A1",
-      "conditionPrices": {
-        "A1": 416.09,
-        "A2": 395.91,
-        "A3": 335.38,
-        "A4": 210.28
-      },
-      "currency": "EUR",
-      "country": "FR",
-      "url": "https://www.rebuy.fr/vendre/mobile/samsung-galaxy-s25-dual-sim-256-go-gris_15586575",
-      "title": "Samsung Galaxy S25 Dual SIM 256 Go gris",
-      "titleVerified": true,
-      "observedAt": "2026-12-05T23:14:02.955Z",
-      "freeShipping": false,
-      "assumptions": [
-        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
-        "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat."
-      ]
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "freeShipping": false
     }
   ],
-  "excludedCount": 42,
+  "excludedCount": 40,
   "deals": [
+    {
+      "id": "242a0fb1f8fc080b6556",
+      "title": "SAMSUNG TU50M70H (2026) TV Mini LED 4K 50\" (126 cm) Smart TV",
+      "url": "https://www.dealabs.com/bons-plans/samsung-tu50m70h-2026-tv-mini-led-4k-50-126-cm-smart-tv-3479367",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "JoyBuy",
+      "category": "High-Tech",
+      "price": 324.98,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-06T02:47:43.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "59450811e64826aa7057",
+      "title": "CamelBak Apex Veste de course Pro Run avec 2 gourdes de 500ml",
+      "url": "https://www.dealabs.com/bons-plans/camelbak-apex-veste-de-course-pro-run-avec-2-gourdes-de-500ml-3479366",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "iBOOD",
+      "category": "Sports & Plein air",
+      "price": 59.95,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-06T02:29:19.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "59c8e3bce43d43df162e",
+      "title": "Trelock LS 290 Pulse-Line kit d'éclairage vélo",
+      "url": "https://www.dealabs.com/bons-plans/trelock-ls-290-pulse-line-kit-declairage-velo-3479364",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "iBOOD",
+      "category": "Sports & Plein air",
+      "price": 24.95,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-06T02:23:26.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "f3090aca0fc3dc4af3c8",
+      "title": "SONGMICS Bureau Électrique, 180 x 80 cm, Marron Rustique et Noir D'Encre | Bureau Assis Debout, 72-120 cm, Charge 70 kg",
+      "url": "https://www.dealabs.com/bons-plans/songmics-bureau-electrique-180-x-80-cm-marron-rustique-et-noir-dencre-bureau-assis-debout-72-120-cm-charge-70-kg-3479361",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Maison & Habitat",
+      "price": 126.91,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-06T01:45:52.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "195ea347ae80dbf1aff7",
+      "title": "Meta Quest 3 - 512Go",
+      "url": "https://www.dealabs.com/bons-plans/meta-quest-3-512go-3479360",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "HiFi International",
+      "category": "High-Tech",
+      "price": 549.95,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-06T01:44:27.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "f8d7703b99a32a021018",
+      "title": "Ecouteurs sans fil Samsung Galaxy Buds3 FE - Noir",
+      "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-buds3-fe-ecouteurs-bluetooth-sans-fil-noir-3479357",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Amazon",
+      "category": "High-Tech",
+      "price": 72.65,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-06T00:44:09.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "0eb21ee81062c14ba6ac",
+      "title": "Chaussures Reebok Relora Sneaker white/blue/black",
+      "url": "https://www.dealabs.com/bons-plans/reebok-relora-sneaker-whiteblueblack-3479356",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Mode & Accessoires",
+      "price": 26.33,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-06T00:37:01.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "e3794aba118fc522b35f",
+      "title": "Jeu de construction Lego Icons Ferrari F2004 et Michael Schumacher 11375",
+      "url": "https://www.dealabs.com/bons-plans/lego-icons-ferrari-f2004-et-michael-schumacher-11375-3479354",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Famille & Enfants",
+      "price": 59.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [
+        "Mention d’occasion dans la description : état à confirmer"
+      ],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-06T00:12:20.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "État ou défaut à vérifier : Mention d’occasion dans la description : état à confirmer",
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "7d00ac8641265267f8f2",
+      "title": "Sélection de T-shirt supporter adidas en promotion - Ex: T-shirt Algérie Coupe du Monde de la Fifa 2026",
+      "url": "https://www.dealabs.com/bons-plans/selection-de-maillots-de-foot-adidas-des-2440eur-ex-maillot-algerie-coupe-du-monde-de-la-fifa-2026-3479042",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Veepee",
+      "category": "Mode & Accessoires",
+      "price": 24.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-06T00:11:54.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "a01df8ae253e989d5e4b",
+      "title": "Siège de Simulation Oplite GTR S8 Infinity Force Cockpit pour Pilotes de Course",
+      "url": "https://www.dealabs.com/bons-plans/siege-de-simulation-oplite-gtr-s8-infinity-force-cockpit-pour-pilotes-de-course-3479351",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Electro Dépôt",
+      "category": "Sports & Plein air",
+      "price": 399.98,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-05T23:59:53.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "d75f5eb2fe932bb53e4e",
+      "title": "Genouillères moto Racer Flexair - Taille S au XL",
+      "url": "https://www.dealabs.com/bons-plans/genouillere-racer-flexair-noir-taille-s-au-xl-3479350",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Outlet Moto",
+      "category": "Auto-Moto",
+      "price": 20,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-05T23:43:04.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "2f05dc382ad235746932",
+      "title": "Sony WH-1000XM5 Casque bluetooth sans fil premium à réduction de bruit",
+      "url": "https://www.dealabs.com/bons-plans/sony-wh-1000xm5-casque-bluetooth-sans-fil-premium-a-reduction-de-bruit-3479349",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Amazon.it",
+      "category": "High-Tech",
+      "price": 176.06,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-05T23:42:43.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "f2209d4af5a4eaf3bff6",
+      "title": "Pneu Été Bridgestone Turanza 6 Enliten - 245/40 R20 99Y XL, Tourisme & SUV & 4X4 (l'unité)",
+      "url": "https://www.dealabs.com/bons-plans/pneu-ete-bridgestone-turanza-6-enliten-24540-r20-99y-xl-tourisme-suv-4x4-3479348",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Auto-Moto",
+      "price": 142.2,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-05T23:39:12.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "972cd739c9e571f4ef66",
+      "title": "Coffret Super Deluxe 2 LP + 3 CD + 1 Blu-ray Creedence Clearwater Revival Live Au Royal",
+      "url": "https://www.dealabs.com/bons-plans/coffret-super-deluxe-2-lp-3-cd-1-blu-ray-creedence-clearwater-revival-live-au-royal-3479346",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Culture & Divertissement",
+      "price": 86.42,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-05T23:26:38.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "ccb2615e7341645627e8",
+      "title": "Blu-ray : Tu ne tueras point",
+      "url": "https://www.dealabs.com/bons-plans/blu-ray-tu-ne-tueras-point-3479342",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Culture & Divertissement",
+      "price": 11.17,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-05T23:19:47.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "477a6d7f05714309306f",
+      "title": "2€ de réduction dès 19€ d'achat, 5€ dès 45€, 10€ dès 89€, 15€ dès 139€, 25€ dès 225€, 39€ dès 345€ et 55€ dès 460€",
+      "url": "https://www.dealabs.com/codes-promo/promo-de-noel-aliexpress-3479343",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "AliExpress",
+      "category": "High-Tech",
+      "price": 2,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-05T23:19:01.000Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
+      "firstSeen": "2026-12-06T03:56:27.875Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
     {
       "id": "cc2c5b1e1021130440f9",
       "title": "Aspirateur laveur tineco i6 max pro",
@@ -274,7 +907,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T23:06:37.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -321,7 +954,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T23:06:13.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -368,7 +1001,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T23:05:41.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -415,7 +1048,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T22:44:22.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -465,12 +1098,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -484,8 +1115,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -512,12 +1143,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -531,8 +1160,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -559,12 +1188,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -578,8 +1205,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -603,7 +1230,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T21:54:42.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -653,12 +1280,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -672,8 +1297,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -697,7 +1322,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T21:43:50.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -744,7 +1369,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T21:42:40.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -794,12 +1419,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -813,8 +1436,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -840,7 +1463,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T20:42:49.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -891,12 +1514,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -910,8 +1531,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -935,7 +1556,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T20:06:01.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -982,7 +1603,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T19:40:18.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -1031,7 +1652,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T19:34:33.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -1079,7 +1700,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T19:20:39.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -1126,7 +1747,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T19:19:12.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
       "stale": false,
@@ -1178,12 +1799,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T23:14:02.955Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -1197,9 +1816,9 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
           "État ou défaut à vérifier : Mention d’occasion dans la description : état à confirmer",
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -1223,7 +1842,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T17:08:47.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -1495,7 +2114,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T16:52:02.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -1587,7 +2206,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T16:44:52.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -1634,7 +2253,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T16:36:58.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -1726,7 +2345,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T16:12:47.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -1773,7 +2392,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T16:12:17.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -1820,7 +2439,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T16:12:03.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -1867,7 +2486,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T16:05:51.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -1962,12 +2581,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -1981,8 +2598,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -2054,12 +2671,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -2073,8 +2688,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -2146,12 +2761,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -2165,8 +2778,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -2193,12 +2806,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -2212,8 +2823,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -2417,7 +3028,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T14:58:03.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -2509,7 +3120,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T13:40:41.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -2556,7 +3167,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T13:10:44.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -2828,7 +3439,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T11:19:53.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -2920,7 +3531,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T11:04:54.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -3012,7 +3623,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T10:28:41.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -3059,7 +3670,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T10:24:33.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -3106,7 +3717,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T09:53:41.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -3153,7 +3764,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T09:50:45.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -3200,7 +3811,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T09:13:52.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T23:53:07.354Z",
       "stale": false,
@@ -3247,7 +3858,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T09:09:10.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -3294,7 +3905,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T08:56:15.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -3341,7 +3952,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T08:54:56.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -3388,7 +3999,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-05T08:43:49.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-05T17:10:25.179Z",
       "stale": false,
@@ -3843,12 +4454,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T07:39:26.463Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -3862,8 +4471,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -3980,12 +4589,10 @@
       "observedAt": "2026-12-05T23:14:02.955Z",
       "productKey": null,
       "firstSeen": "2026-12-05T07:39:26.463Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -3999,8 +4606,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -6280,70 +6887,33 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T16:32:33.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
-      "productKey": "rebuy-auto-6a4b93a5b131cf6f70d1",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
       "firstSeen": "2026-12-04T16:57:24.872Z",
       "stale": false,
       "exclusions": [],
       "discovery": {
-        "status": "matched",
-        "searchUrl": "https://www.rebuy.fr/vendre/rechercher?query=google%20pixel%2010a%20128%20Go"
+        "status": "error",
+        "reason": "HTTP 429"
       },
       "analysis": {
-        "status": "unprofitable",
+        "status": "unverified",
         "qualified": false,
-        "comparisonVerified": true,
-        "resale": 255.53,
-        "cost": 388.69,
-        "fees": 20.78,
-        "profit": -153.94,
-        "roi": -39.6,
-        "maximumPurchasePrice": 177.8,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
         "score": null,
-        "liquidity": "Reprise professionnelle, sous contrôle",
+        "liquidity": "Non mesurée",
         "reasons": [
-          "Bénéfice inférieur à 30 €",
-          "Rendement inférieur à 25 %"
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "HTTP 429"
         ],
-        "evidence": {
-          "type": "buyback",
-          "provider": "Rebuy",
-          "productKey": "rebuy-auto-6a4b93a5b131cf6f70d1",
-          "price": 255.53,
-          "grade": "A1",
-          "conditionPrices": {
-            "A1": 255.53,
-            "A2": 238.48,
-            "A3": 201.95,
-            "A4": 126.45
-          },
-          "currency": "EUR",
-          "country": "FR",
-          "url": "https://www.rebuy.fr/vendre/mobile/google-pixel-10a-dual-sim-128-go-noir-volcanique_22238998",
-          "title": "Google Pixel 10a Dual SIM 128 Go noir volcanique",
-          "titleVerified": true,
-          "observedAt": "2026-12-05T23:14:02.955Z",
-          "freeShipping": false,
-          "assumptions": [
-            "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-            "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-            "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
-            "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat."
-          ]
-        },
-        "assumptions": [
-          "Estimation de rachat non contractuelle, sous réserve de contrôle de l’état, des accessoires et de l’éligibilité du vendeur.",
-          "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-          "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-          "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
-          "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat.",
-          "Transport entrant estimé : 10 € ; à confirmer à la commande.",
-          "Provision de risque : 5 % de la revente. Calcul avant fiscalité et rémunération du temps. Stock et prix à reconfirmer avant achat."
-        ],
-        "feeRate": 0,
-        "riskRate": 5,
-        "outbound": 8,
-        "inbound": 10
+        "evidence": null,
+        "assumptions": []
       }
     },
     {
@@ -6769,7 +7339,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T15:59:41.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T16:57:24.872Z",
       "stale": false,
@@ -6951,7 +7521,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T15:42:31.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T16:57:24.872Z",
       "stale": false,
@@ -7358,7 +7928,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T14:41:25.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T16:57:24.872Z",
       "stale": false,
@@ -8080,7 +8650,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T11:47:55.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T16:57:24.872Z",
       "stale": false,
@@ -8127,7 +8697,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T11:09:06.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T16:57:24.872Z",
       "stale": false,
@@ -8264,69 +8834,33 @@
       "shipping": 0,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T09:45:27.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
-      "productKey": "rebuy-auto-f17998487e5ba6338f01",
+      "observedAt": "2026-12-06T03:56:27.875Z",
+      "productKey": null,
       "firstSeen": "2026-12-04T16:57:24.872Z",
       "stale": false,
       "exclusions": [],
       "discovery": {
-        "status": "matched",
-        "searchUrl": "https://www.rebuy.fr/vendre/rechercher?query=samsung%20galaxy%20s25%20256%20Go"
+        "status": "error",
+        "reason": "HTTP 429"
       },
       "analysis": {
-        "status": "unprofitable",
+        "status": "unverified",
         "qualified": false,
-        "comparisonVerified": true,
-        "resale": 416.09,
-        "cost": 484.99,
-        "fees": 28.8,
-        "profit": -97.7,
-        "roi": -20.15,
-        "maximumPurchasePrice": 309.82,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
         "score": null,
-        "liquidity": "Reprise professionnelle, sous contrôle",
+        "liquidity": "Non mesurée",
         "reasons": [
-          "Bénéfice inférieur à 30 €",
-          "Rendement inférieur à 25 %"
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "HTTP 429"
         ],
-        "evidence": {
-          "type": "buyback",
-          "provider": "Rebuy",
-          "productKey": "rebuy-auto-f17998487e5ba6338f01",
-          "price": 416.09,
-          "grade": "A1",
-          "conditionPrices": {
-            "A1": 416.09,
-            "A2": 395.91,
-            "A3": 335.38,
-            "A4": 210.28
-          },
-          "currency": "EUR",
-          "country": "FR",
-          "url": "https://www.rebuy.fr/vendre/mobile/samsung-galaxy-s25-dual-sim-256-go-gris_15586575",
-          "title": "Samsung Galaxy S25 Dual SIM 256 Go gris",
-          "titleVerified": true,
-          "observedAt": "2026-12-05T23:14:02.955Z",
-          "freeShipping": false,
-          "assumptions": [
-            "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-            "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-            "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
-            "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat."
-          ]
-        },
-        "assumptions": [
-          "Estimation de rachat non contractuelle, sous réserve de contrôle de l’état, des accessoires et de l’éligibilité du vendeur.",
-          "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
-          "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
-          "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
-          "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat.",
-          "Provision de risque : 5 % de la revente. Calcul avant fiscalité et rémunération du temps. Stock et prix à reconfirmer avant achat."
-        ],
-        "feeRate": 0,
-        "riskRate": 5,
-        "outbound": 8,
-        "inbound": 0
+        "evidence": null,
+        "assumptions": []
       }
     },
     {
@@ -8347,7 +8881,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T08:19:39.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T16:57:24.872Z",
       "stale": false,
@@ -8574,7 +9108,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T07:40:53.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T07:52:22.121Z",
       "stale": false,
@@ -8756,7 +9290,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T07:30:13.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T07:52:22.121Z",
       "stale": false,
@@ -9304,7 +9838,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T06:41:41.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T07:52:22.121Z",
       "stale": false,
@@ -12456,15 +12990,14 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-04T15:56:01.000Z",
-      "observedAt": "2026-12-05T23:14:02.955Z",
+      "observedAt": "2026-12-06T03:56:27.875Z",
       "productKey": null,
       "firstSeen": "2026-12-04T16:57:24.872Z",
       "stale": false,
       "exclusions": [],
       "discovery": {
-        "status": "unmatched",
-        "searchUrl": "https://www.rebuy.fr/vendre/rechercher?query=google%20pixel%2010%20pro%20128%20Go",
-        "reason": "Aucune référence Rebuy avec le même modèle, la même capacité et la même couleur."
+        "status": "error",
+        "reason": "HTTP 429"
       },
       "analysis": {
         "status": "unverified",
@@ -12480,7 +13013,7 @@
         "liquidity": "Non mesurée",
         "reasons": [
           "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Aucune référence Rebuy avec le même modèle, la même capacité et la même couleur."
+          "HTTP 429"
         ],
         "evidence": null,
         "assumptions": []
@@ -12541,15 +13074,15 @@
     "scope": "France · neuf prioritaire"
   },
   "health": {
-    "state": "partial",
-    "message": "Couverture partielle : seules les offres avec comparaison vérifiée peuvent produire une alerte.",
+    "state": "coverage_missing",
+    "message": "Aucune offre actuelle couverte par une comparaison de revente vérifiée. Le catalogue de comparaison doit être élargi.",
     "exitCode": 0,
-    "currentOffers": 60,
-    "comparedOffers": 2,
-    "unverifiedOffers": 58,
+    "currentOffers": 63,
+    "comparedOffers": 0,
+    "unverifiedOffers": 63,
     "qualifiedOffers": 0,
     "acquisitionSources": 4,
-    "comparisonSources": 6,
-    "currentReferences": 6
+    "comparisonSources": 2,
+    "currentReferences": 2
   }
 }
