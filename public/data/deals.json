@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T20:14:55.431Z",
+  "updatedAt": "2026-12-19T23:01:31.009Z",
   "sources": [
     {
       "id": "dealabs",
@@ -8,7 +8,7 @@
       "url": "https://www.dealabs.com/rss",
       "status": "ok",
       "count": 30,
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     },
     {
       "id": "dealabs-phones",
@@ -16,7 +16,7 @@
       "url": "https://www.dealabs.com/rss/groupe/telephonie",
       "status": "ok",
       "count": 30,
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     },
     {
       "id": "dealabs-gaming",
@@ -24,7 +24,7 @@
       "url": "https://www.dealabs.com/rss/groupe/consoles-jeux-video",
       "status": "ok",
       "count": 30,
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     },
     {
       "id": "dealabs-tech",
@@ -32,87 +32,1351 @@
       "url": "https://www.dealabs.com/rss/groupe/high-tech",
       "status": "ok",
       "count": 30,
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     },
     {
       "id": "sony-wh1000xm5-black",
       "name": "Rebuy · Sony WH-1000XM5 noir · comme neuf",
       "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/sony-wh-1000xm5-noir_12553215",
-      "status": "error",
-      "error": "HTTP 429",
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "status": "ok",
+      "count": 1,
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     },
     {
       "id": "nintendo-switch-oled-white",
       "name": "Rebuy · Switch OLED blanche standard · comme neuve",
       "url": "https://www.rebuy.fr/vendre/nintendo-switch/nintendo-switch-oled-64-go-incl-une-manette-blanc-et-blanc-blanc_12261899",
-      "status": "error",
-      "error": "HTTP 429",
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "status": "ok",
+      "count": 1,
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     },
     {
       "id": "apple-airpods-pro2-usbc",
       "name": "Rebuy · AirPods Pro 2 USB-C complets · comme neufs",
       "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/apple-airpods-pro-2-avec-boitier-magsafe-usb-c-blanc_15189654",
-      "status": "error",
-      "error": "HTTP 429",
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "status": "ok",
+      "count": 1,
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     },
     {
       "id": "sony-ps5-slim-1tb-disc-cfi2016",
       "name": "Rebuy · PS5 Slim disque 1 To CFI-2016 · comme neuve",
       "url": "https://www.rebuy.fr/vendre/playstation-5/sony-playstation-5-slim-1-to-edition-disque-incl-manette-sans-fil-dualsense-blanc_15358283",
-      "status": "error",
-      "error": "HTTP 429",
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "status": "ok",
+      "count": 1,
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     },
     {
       "id": "sony-dualsense-white-standard",
       "name": "Easy Cash · DualSense blanche standard · bon état",
       "url": "https://prix.easycash.fr/vendez/fiche-produit/Acc.%20de%20jeux%20vid%C3%A9o/PlayStation%205%20%28PS5%29/Manette/OUI/Blanc/Acc.%20de%20jeux%20vid%C3%A9o%20SONY%20Manette%20Sans%20Fil%20DualSense%20Blanc%20PS5?id=004487175&grade=B",
-      "status": "ok",
-      "count": 1,
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "status": "error",
+      "error": "HTTP 403",
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     },
     {
       "id": "sony-dualsense-blue-standard",
       "name": "Easy Cash · DualSense bleue standard · bon état",
       "url": "https://prix.easycash.fr/vendez/fiche-produit/Acc.%20de%20jeux%20vid%C3%A9o/PlayStation%205%20%28PS5%29/Manette/OUI/Bleu/Acc.%20de%20jeux%20vid%C3%A9o%20SONY%20Manette%20Sans%20Fil%20DualSense%20Bleu%20PS5?grade=B&id=005116764",
+      "status": "error",
+      "error": "HTTP 403",
+      "checkedAt": "2026-12-19T23:01:31.009Z"
+    },
+    {
+      "id": "rebuy-auto-625b98b36c2acddedf8b",
+      "name": "Rebuy · recherche automatique · Sony WF-1000XM5 noir",
+      "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/sony-wf-1000xm5-noir_15162074",
       "status": "ok",
       "count": 1,
-      "checkedAt": "2026-12-19T20:14:55.431Z"
+      "checkedAt": "2026-12-19T23:01:31.009Z"
     }
   ],
   "referencePrices": [
     {
       "type": "buyback",
-      "provider": "Easy Cash",
-      "productKey": "sony-dualsense-white-standard",
-      "price": 23,
+      "provider": "Rebuy",
+      "productKey": "sony-wh1000xm5-black",
+      "price": 13.89,
+      "grade": "A1",
+      "conditionPrices": {
+        "A1": 13.89,
+        "A2": 11.98,
+        "A3": 9.6,
+        "A4": 6.42
+      },
       "currency": "EUR",
       "country": "FR",
-      "url": "https://prix.easycash.fr/vendez/fiche-produit/Acc.%20de%20jeux%20vid%C3%A9o/PlayStation%205%20%28PS5%29/Manette/OUI/Blanc/Acc.%20de%20jeux%20vid%C3%A9o%20SONY%20Manette%20Sans%20Fil%20DualSense%20Blanc%20PS5?id=004487175&grade=B",
-      "title": "Acc. de jeux vidéo SONY Manette Sans Fil DualSense Blanc PS5",
+      "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/sony-wh-1000xm5-noir_12553215",
+      "title": "Sony WH-1000XM5 noir",
       "titleVerified": true,
-      "observedAt": "2026-12-19T20:14:55.431Z",
-      "freeShipping": false
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "freeShipping": false,
+      "assumptions": [
+        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
+        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
+        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions)."
+      ]
     },
     {
       "type": "buyback",
-      "provider": "Easy Cash",
-      "productKey": "sony-dualsense-blue-standard",
-      "price": 28,
+      "provider": "Rebuy",
+      "productKey": "nintendo-switch-oled-white",
+      "price": 125.72,
+      "grade": "A1",
+      "conditionPrices": {
+        "A1": 125.72,
+        "A2": 116.24,
+        "A3": 106.75,
+        "A4": 74.74
+      },
       "currency": "EUR",
       "country": "FR",
-      "url": "https://prix.easycash.fr/vendez/fiche-produit/Acc.%20de%20jeux%20vid%C3%A9o/PlayStation%205%20%28PS5%29/Manette/OUI/Bleu/Acc.%20de%20jeux%20vid%C3%A9o%20SONY%20Manette%20Sans%20Fil%20DualSense%20Bleu%20PS5?grade=B&id=005116764",
-      "title": "Acc. de jeux vidéo SONY Manette Sans Fil DualSense Bleu PS5",
+      "url": "https://www.rebuy.fr/vendre/nintendo-switch/nintendo-switch-oled-64-go-incl-une-manette-blanc-et-blanc-blanc_12261899",
+      "title": "Nintendo Switch OLED 64 Go [incl. une manette blanc et blanc] blanc",
       "titleVerified": true,
-      "observedAt": "2026-12-19T20:14:55.431Z",
-      "freeShipping": false
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "freeShipping": false,
+      "assumptions": [
+        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
+        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
+        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions)."
+      ]
+    },
+    {
+      "type": "buyback",
+      "provider": "Rebuy",
+      "productKey": "apple-airpods-pro2-usbc",
+      "price": 41.33,
+      "grade": "A1",
+      "conditionPrices": {
+        "A1": 41.33,
+        "A2": 38.49,
+        "A3": 33.62,
+        "A4": 23.08
+      },
+      "currency": "EUR",
+      "country": "FR",
+      "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/apple-airpods-pro-2-avec-boitier-magsafe-usb-c-blanc_15189654",
+      "title": "Apple AirPods Pro 2 [avec boitier MagSafe USB-C] blanc",
+      "titleVerified": true,
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "freeShipping": false,
+      "assumptions": [
+        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
+        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
+        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions)."
+      ]
+    },
+    {
+      "type": "buyback",
+      "provider": "Rebuy",
+      "productKey": "sony-ps5-slim-1tb-disc-cfi2016",
+      "price": 465.09,
+      "grade": "A1",
+      "conditionPrices": {
+        "A1": 465.09,
+        "A2": 442.53,
+        "A3": 415.45,
+        "A4": 284.58
+      },
+      "currency": "EUR",
+      "country": "FR",
+      "url": "https://www.rebuy.fr/vendre/playstation-5/sony-playstation-5-slim-1-to-edition-disque-incl-manette-sans-fil-dualsense-blanc_15358283",
+      "title": "Sony PlayStation 5 slim 1 To [Édition disque incl. manette sans fil DualSense] blanc",
+      "titleVerified": true,
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "freeShipping": false,
+      "assumptions": [
+        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
+        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
+        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
+        "Console avec DualSense blanche d’origine, câble USB, alimentation d’origine, HDMI 2.1 et pieds horizontaux. Questionnaire vérifié le 25/09/2026 ; aucun produit mis en vente."
+      ]
+    },
+    {
+      "type": "buyback",
+      "provider": "Rebuy",
+      "productKey": "rebuy-auto-625b98b36c2acddedf8b",
+      "price": 27.83,
+      "grade": "A1",
+      "conditionPrices": {
+        "A1": 27.83,
+        "A2": 24.42,
+        "A3": 20.15,
+        "A4": 14.46
+      },
+      "currency": "EUR",
+      "country": "FR",
+      "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/sony-wf-1000xm5-noir_15162074",
+      "title": "Sony WF-1000XM5 noir",
+      "titleVerified": true,
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "freeShipping": false,
+      "assumptions": [
+        "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
+        "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
+        "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
+        "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat."
+      ]
     }
   ],
   "excludedCount": 68,
   "deals": [
+    {
+      "id": "961173a15e2f708156a5",
+      "title": "Aspirateur robot laveur Roborock Qrevo CurvX - 22 000 Pa, FlexiArm, Station 80°C",
+      "url": "https://www.dealabs.com/bons-plans/aspirateur-robot-laveur-roborock-qrevo-curvx-22-000-pa-flexiarm-station-80c-3489713?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=aspirateur-robot-laveur-roborock-qrevo-curvx-22-000-pa-flexiarm-station-80c-3489713",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Cdiscount",
+      "category": "Maison & Habitat",
+      "price": 499,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T22:42:23.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "868fc7da36cf4313b4d3",
+      "title": "Montre Casio quartz 38 mm - Boîtier en laiton, bracelet en acier inoxydable étanche 3 bar (Livraison entre mai et juin)",
+      "url": "https://www.dealabs.com/bons-plans/montre-casio-38cm-boitier-en-laiton-bracelet-en-acier-inoxydable-verre-mineral-etanche-a-3-bar-date-3489715?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=montre-casio-38cm-boitier-en-laiton-bracelet-en-acier-inoxydable-verre-mineral-etanche-a-3-bar-date-3489715",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Mode & Accessoires",
+      "price": 28,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T22:38:54.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "3ade4759812cbd6bbc41",
+      "title": "Vinyle L'école du micro d'argent - édition limitée",
+      "url": "https://www.dealabs.com/bons-plans/vinyle-lecole-du-micro-dargent-edition-limitee-3489714?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=vinyle-lecole-du-micro-dargent-edition-limitee-3489714",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Cultura",
+      "category": "Culture & Divertissement",
+      "price": 19.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T22:38:11.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "3d1398cc83de9dfa9022",
+      "title": "Console de Mixage Elgato Stream Deck +",
+      "url": "https://www.dealabs.com/bons-plans/stream-deck-3489709?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=stream-deck-3489709",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Elgato",
+      "category": "High-Tech",
+      "price": 159.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T22:14:35.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "ebdcb3adb1a37f75a161",
+      "title": "Console de Mixage Elgato Stream Deck +",
+      "url": "https://www.dealabs.com/bons-plans/stream-deck-3489709?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=stream-deck-3489709",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Elgato",
+      "category": "High-Tech",
+      "price": 159.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T22:14:35.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "8c6cda82406c0b69e589",
+      "title": "Jeu de construction Lego Technic 42207 Ferrari SF24 - Carrefour Sannois (95)",
+      "url": "https://www.dealabs.com/bons-plans/lego-technic-42207-ferrari-sf24-magasin-carrefour-sannois-3489703?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=lego-technic-42207-ferrari-sf24-magasin-carrefour-sannois-3489703",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "À vérifier",
+      "category": "Famille & Enfants",
+      "price": 107.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T22:05:02.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "ba8e7aa120f7171d9c42",
+      "title": "Peluche Snackles Humphrey de Zuru - 35 cm",
+      "url": "https://www.dealabs.com/bons-plans/peluche-snackles-35-cm-humphrey-de-zuru-3489700?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=peluche-snackles-35-cm-humphrey-de-zuru-3489700",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Famille & Enfants",
+      "price": 8,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:57:38.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "722ad2eccb5dab4e4650",
+      "title": "Doudoune bicolore avec capuche Atlas For Men Adventure - Tailles du M au 5XL, Coloris vert",
+      "url": "https://www.dealabs.com/bons-plans/doudoune-bicolore-avec-capuche-atlas-for-men-adventure-tailles-du-m-au-5xl-coloris-vert-3489698?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=doudoune-bicolore-avec-capuche-atlas-for-men-adventure-tailles-du-m-au-5xl-coloris-vert-3489698",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Decathlon",
+      "category": "Mode & Accessoires",
+      "price": 27.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:51:04.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "5863d4befcba627ed2eb",
+      "title": "Étui de Transport Turtle Beach PlayTrek pour Nintendo Switch 2",
+      "url": "https://www.dealabs.com/bons-plans/turtle-beach-playtrek-mallette-mince-pour-nintendo-switch-2-lite-oled-3489697?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=turtle-beach-playtrek-mallette-mince-pour-nintendo-switch-2-lite-oled-3489697",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Consoles & Jeux vidéo",
+      "price": 9.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:42:10.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "7ea84f2f4c04a43c2288",
+      "title": "Étui de Transport Turtle Beach PlayTrek pour Nintendo Switch 2",
+      "url": "https://www.dealabs.com/bons-plans/turtle-beach-playtrek-mallette-mince-pour-nintendo-switch-2-lite-oled-3489697?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=turtle-beach-playtrek-mallette-mince-pour-nintendo-switch-2-lite-oled-3489697",
+      "source": "Dealabs · consoles et jeux vidéo",
+      "sourceId": "dealabs-gaming",
+      "merchant": "Amazon",
+      "category": "Consoles & Jeux vidéo",
+      "price": 9.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:42:10.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "2c7129629a1faf226682",
+      "title": "NBA 2K27 sur PS5 ou Xbox Series X",
+      "url": "https://www.dealabs.com/bons-plans/nba-2k27-sur-ps5-ou-xbox-series-x-jeu-physique-neuf-version-francaise-3489691?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=nba-2k27-sur-ps5-ou-xbox-series-x-jeu-physique-neuf-version-francaise-3489691",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "NexPlay",
+      "category": "Consoles & Jeux vidéo",
+      "price": 19.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:26:35.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "7dd2eb6c0ffe98f3b112",
+      "title": "NBA 2K27 sur PS5 ou Xbox Series X",
+      "url": "https://www.dealabs.com/bons-plans/nba-2k27-sur-ps5-ou-xbox-series-x-jeu-physique-neuf-version-francaise-3489691?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=nba-2k27-sur-ps5-ou-xbox-series-x-jeu-physique-neuf-version-francaise-3489691",
+      "source": "Dealabs · consoles et jeux vidéo",
+      "sourceId": "dealabs-gaming",
+      "merchant": "NexPlay",
+      "category": "Consoles & Jeux vidéo",
+      "price": 19.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:26:35.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "b148ebd31af0f002f7cf",
+      "title": "Doudoune courte douce femme Uniqlo - XXS au XXL, 4 coloris",
+      "url": "https://www.dealabs.com/bons-plans/doudoune-courte-douce-femme-uniqlo-xxs-au-xxl-4-coloris-3489688?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=doudoune-courte-douce-femme-uniqlo-xxs-au-xxl-4-coloris-3489688",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Uniqlo",
+      "category": "Mode & Accessoires",
+      "price": 59.9,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:16:37.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "a772dda17ea03f30a62e",
+      "title": "Pince à Rivets 4 en 1 Valuemax avec 200 rivets - 4 têtes : 2,4 à 4,8 mm",
+      "url": "https://www.dealabs.com/bons-plans/pince-a-rivet-a-nouveau-dispo-3489686?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=pince-a-rivet-a-nouveau-dispo-3489686",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Amazon",
+      "category": "Jardin & Bricolage",
+      "price": 6.68,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:12:24.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "c39efcc3a7ab7010f9ae",
+      "title": "Camion radiocommandé Tamiya Mercedes-Benz MB Arocs 3348 - Benne arrière 3 essieux, 1/14 , RC",
+      "url": "https://www.dealabs.com/bons-plans/camion-radiocommande-tamiya-mercedes-benz-mb-arocs-3348-benne-arriere-3-essieux-114-rc-3489681?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=camion-radiocommande-tamiya-mercedes-benz-mb-arocs-3348-benne-arriere-3-essieux-114-rc-3489681",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Lindinger",
+      "category": "Famille & Enfants",
+      "price": 379.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:05:25.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "5d8f973b0b0df25b702e",
+      "title": "Smartphone Samsung Galaxy S26 - 256 Go (via 220€ fidélité)",
+      "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-256go-noir-3489680?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=samsung-galaxy-s26-256go-noir-3489680",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Auchan",
+      "category": "High-Tech",
+      "price": 899,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:05:22.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "a8b3f0a7d5bd744dbc36",
+      "title": "Smartphone Samsung Galaxy S26 - 256 Go (via 220€ fidélité)",
+      "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-256go-noir-3489680?utm_source=rss&utm_medium=rss&utm_campaign=group-telephonie&utm_content=samsung-galaxy-s26-256go-noir-3489680",
+      "source": "Dealabs · téléphonie",
+      "sourceId": "dealabs-phones",
+      "merchant": "Auchan",
+      "category": "High-Tech",
+      "price": 899,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:05:22.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "83176886fc01c5f94ebc",
+      "title": "Smartphone Samsung Galaxy S26 - 256 Go (via 220€ fidélité)",
+      "url": "https://www.dealabs.com/bons-plans/samsung-galaxy-s26-256go-noir-3489680?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=samsung-galaxy-s26-256go-noir-3489680",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Auchan",
+      "category": "High-Tech",
+      "price": 899,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:05:22.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "9a97ec6ef903f3c52394",
+      "title": "Écouteurs sans fil Sony WF-1000XM5 - Réduction de Bruit, coloris Noir",
+      "url": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sony-wf-1000xm5-reduction-de-bruit-coloris-noir-3489679?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=ecouteurs-sans-fil-sony-wf-1000xm5-reduction-de-bruit-coloris-noir-3489679",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Darty",
+      "category": "High-Tech",
+      "price": 129.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:03:23.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": "rebuy-auto-625b98b36c2acddedf8b",
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "matched",
+        "searchUrl": "https://www.rebuy.fr/vendre/rechercher?query=sony%20wf1000xm5"
+      },
+      "analysis": {
+        "status": "unprofitable",
+        "qualified": false,
+        "comparisonVerified": true,
+        "resale": 27.83,
+        "cost": 139.99,
+        "fees": 9.39,
+        "profit": -121.55,
+        "roi": -86.83,
+        "maximumPurchasePrice": 0,
+        "score": null,
+        "liquidity": "Reprise professionnelle, sous contrôle",
+        "reasons": [
+          "Bénéfice inférieur à 30 €",
+          "Rendement inférieur à 25 %"
+        ],
+        "evidence": {
+          "type": "buyback",
+          "provider": "Rebuy",
+          "productKey": "rebuy-auto-625b98b36c2acddedf8b",
+          "price": 27.83,
+          "grade": "A1",
+          "conditionPrices": {
+            "A1": 27.83,
+            "A2": 24.42,
+            "A3": 20.15,
+            "A4": 14.46
+          },
+          "currency": "EUR",
+          "country": "FR",
+          "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/sony-wf-1000xm5-noir_15162074",
+          "title": "Sony WF-1000XM5 noir",
+          "titleVerified": true,
+          "observedAt": "2026-12-19T23:01:31.009Z",
+          "freeShipping": false,
+          "assumptions": [
+            "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
+            "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
+            "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
+            "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat."
+          ]
+        },
+        "assumptions": [
+          "Estimation de rachat non contractuelle, sous réserve de contrôle de l’état, des accessoires et de l’éligibilité du vendeur.",
+          "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
+          "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
+          "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
+          "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat.",
+          "Transport entrant estimé : 10 € ; à confirmer à la commande.",
+          "Provision de risque : 5 % de la revente. Calcul avant fiscalité et rémunération du temps. Stock et prix à reconfirmer avant achat."
+        ],
+        "feeRate": 0,
+        "riskRate": 5,
+        "outbound": 8,
+        "inbound": 10
+      }
+    },
+    {
+      "id": "922997eb0e6cabe39eb7",
+      "title": "Écouteurs sans fil Sony WF-1000XM5 - Réduction de Bruit, coloris Noir",
+      "url": "https://www.dealabs.com/bons-plans/ecouteurs-sans-fil-sony-wf-1000xm5-reduction-de-bruit-coloris-noir-3489679?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=ecouteurs-sans-fil-sony-wf-1000xm5-reduction-de-bruit-coloris-noir-3489679",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Darty",
+      "category": "High-Tech",
+      "price": 129.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:03:23.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": "rebuy-auto-625b98b36c2acddedf8b",
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "matched",
+        "searchUrl": "https://www.rebuy.fr/vendre/rechercher?query=sony%20wf1000xm5"
+      },
+      "analysis": {
+        "status": "unprofitable",
+        "qualified": false,
+        "comparisonVerified": true,
+        "resale": 27.83,
+        "cost": 139.99,
+        "fees": 9.39,
+        "profit": -121.55,
+        "roi": -86.83,
+        "maximumPurchasePrice": 0,
+        "score": null,
+        "liquidity": "Reprise professionnelle, sous contrôle",
+        "reasons": [
+          "Bénéfice inférieur à 30 €",
+          "Rendement inférieur à 25 %"
+        ],
+        "evidence": {
+          "type": "buyback",
+          "provider": "Rebuy",
+          "productKey": "rebuy-auto-625b98b36c2acddedf8b",
+          "price": 27.83,
+          "grade": "A1",
+          "conditionPrices": {
+            "A1": 27.83,
+            "A2": 24.42,
+            "A3": 20.15,
+            "A4": 14.46
+          },
+          "currency": "EUR",
+          "country": "FR",
+          "url": "https://www.rebuy.fr/vendre/casques-et-ecouteurs/sony-wf-1000xm5-noir_15162074",
+          "title": "Sony WF-1000XM5 noir",
+          "titleVerified": true,
+          "observedAt": "2026-12-19T23:01:31.009Z",
+          "freeShipping": false,
+          "assumptions": [
+            "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
+            "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
+            "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
+            "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat."
+          ]
+        },
+        "assumptions": [
+          "Estimation de rachat non contractuelle, sous réserve de contrôle de l’état, des accessoires et de l’éligibilité du vendeur.",
+          "Tarif de rachat public, paiement en argent hors coupons et bons d’achat. Pour le neuf, scénario A1 ; pour l’occasion admissible, scénario A4. Le questionnaire final et le contrôle du produit peuvent modifier ce montant.",
+          "Hypothèse : produit pleinement fonctionnel, authentique, complet avec tous les accessoires d’origine requis. Éligibilité du vendeur et conditions de reprise à confirmer.",
+          "Les conditions Rebuy visent les consommateurs finaux et les quantités usuelles de particuliers. L’éligibilité d’une activité d’achat-revente, les justificatifs et les conditions applicables doivent être confirmés auprès de Rebuy avant achat (https://www.rebuy.fr/legal/terms-and-conditions).",
+          "Correspondance automatique du titre : modèle, capacité et couleur. Version régionale, connectivité, facture et accessoires à confirmer avant achat.",
+          "Transport entrant estimé : 10 € ; à confirmer à la commande.",
+          "Provision de risque : 5 % de la revente. Calcul avant fiscalité et rémunération du temps. Stock et prix à reconfirmer avant achat."
+        ],
+        "feeRate": 0,
+        "riskRate": 5,
+        "outbound": 8,
+        "inbound": 10
+      }
+    },
+    {
+      "id": "8b531cb36a93ff7bd011",
+      "title": "Ecouteurs sans fil Apple Airpods Pro 3",
+      "url": "https://www.dealabs.com/bons-plans/airpods-pro-3-blanc-3489677?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=airpods-pro-3-blanc-3489677",
+      "source": "Dealabs · toutes les offres",
+      "sourceId": "dealabs",
+      "merchant": "Auchan",
+      "category": "High-Tech",
+      "price": 199,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:00:04.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "42817c139eb12128cf2b",
+      "title": "Ecouteurs sans fil Apple Airpods Pro 3",
+      "url": "https://www.dealabs.com/bons-plans/airpods-pro-3-blanc-3489677?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=airpods-pro-3-blanc-3489677",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Auchan",
+      "category": "High-Tech",
+      "price": 199,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T21:00:04.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "f3faed3a312fa57ce676",
+      "title": "Micro-casque Razer Blackshark V2 Pro (vendeur tiers)",
+      "url": "https://www.dealabs.com/bons-plans/razer-blackshark-v2-pro-playstation-3489665?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=razer-blackshark-v2-pro-playstation-3489665",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Amazon",
+      "category": "High-Tech",
+      "price": 100.99,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T20:27:12.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T23:01:31.009Z",
+      "stale": false,
+      "exclusions": [],
+      "discovery": {
+        "status": "unsupported",
+        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+      },
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Aucun prix de reprise ni historique de ventes comparable disponible",
+          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
     {
       "id": "9a2f49d8322f9bd5ccd4",
       "title": "Chausson Sherpa Polaire femme Passenger (du 35.5 au 40.5)",
@@ -132,6 +1396,51 @@
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T20:01:53.000Z",
       "observedAt": "2026-12-19T20:14:55.431Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T20:14:55.431Z",
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "127cc95441bbba87e8b5",
+      "title": "Ecran PC 27\" Aoc Q27G42XE - IPS, 16:9, 2560 x 1440 (WQHD), 1 ms, 180 Hz, HDR, G-Sync, HDMI/DisplayPort",
+      "url": "https://www.dealabs.com/bons-plans/ecran-aoc-q27g42xe-ecran-pc-27-ips-169-2560-x-1440-wqhd-1-ms-180-hz-hdr-g-sync-hdmidisplayport-3489655?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=ecran-aoc-q27g42xe-ecran-pc-27-ips-169-2560-x-1440-wqhd-1-ms-180-hz-hdr-g-sync-hdmidisplayport-3489655",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Materiel.net",
+      "category": "High-Tech",
+      "price": 119.95,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T20:01:20.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -181,12 +1490,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -200,22 +1507,22 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
       }
     },
     {
-      "id": "127cc95441bbba87e8b5",
-      "title": "Ecran PC 27\" Aoc Q27G42XE - IPS, 16:9, 2560 x 1440 (WQHD), 1 ms, 180 Hz, HDR, G-Sync, HDMI/DisplayPort",
-      "url": "https://www.dealabs.com/bons-plans/ecran-aoc-q27g42xe-ecran-pc-27-ips-169-2560-x-1440-wqhd-1-ms-180-hz-hdr-g-sync-hdmidisplayport-3489655?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=ecran-aoc-q27g42xe-ecran-pc-27-ips-169-2560-x-1440-wqhd-1-ms-180-hz-hdr-g-sync-hdmidisplayport-3489655",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Materiel.net",
-      "category": "High-Tech",
-      "price": 119.95,
+      "id": "93446054e0dfb9628598",
+      "title": "Table d'arcade Head-to-Head Pac-Man ARCADE1UP - Carrefour Calais Mivoix (62)",
+      "url": "https://www.dealabs.com/bons-plans/table-darcade-head-to-head-pac-man-arcade1up-3489652?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=table-darcade-head-to-head-pac-man-arcade1up-3489652",
+      "source": "Dealabs · consoles et jeux vidéo",
+      "sourceId": "dealabs-gaming",
+      "merchant": "Carrefour",
+      "category": "Consoles & Jeux vidéo",
+      "price": 279.99,
       "currency": "EUR",
       "country": "FR",
       "condition": "new",
@@ -224,8 +1531,8 @@
       "conditionWarnings": [],
       "shipping": null,
       "conditionalPrice": null,
-      "publishedAt": "2026-12-19T20:01:20.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "publishedAt": "2026-12-19T19:55:01.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -275,12 +1582,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -294,22 +1599,22 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
       }
     },
     {
-      "id": "93446054e0dfb9628598",
-      "title": "Table d'arcade Head-to-Head Pac-Man ARCADE1UP - Carrefour Calais Mivoix (62)",
-      "url": "https://www.dealabs.com/bons-plans/table-darcade-head-to-head-pac-man-arcade1up-3489652?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=table-darcade-head-to-head-pac-man-arcade1up-3489652",
-      "source": "Dealabs · consoles et jeux vidéo",
-      "sourceId": "dealabs-gaming",
-      "merchant": "Carrefour",
-      "category": "Consoles & Jeux vidéo",
-      "price": 279.99,
+      "id": "c672417c52ba310c74d6",
+      "title": "TV 55\" Xiaomi, 4K UHD QLED, Smart TV, Google TV, Contrôle Vocal, HDR10+, Mode Game Boost 120Hz, Compatible avec Airplay & Google Cast",
+      "url": "https://www.dealabs.com/bons-plans/xiaomi-tv-55-4k-uhd-qled-smart-tv-google-tv-controle-vocal-hdr10-mode-game-boost-120hz-compatible-avec-airplay-google-cast-3489651?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=xiaomi-tv-55-4k-uhd-qled-smart-tv-google-tv-controle-vocal-hdr10-mode-game-boost-120hz-compatible-avec-airplay-google-cast-3489651",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Amazon",
+      "category": "High-Tech",
+      "price": 379.99,
       "currency": "EUR",
       "country": "FR",
       "condition": "new",
@@ -318,8 +1623,8 @@
       "conditionWarnings": [],
       "shipping": null,
       "conditionalPrice": null,
-      "publishedAt": "2026-12-19T19:55:01.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "publishedAt": "2026-12-19T19:53:48.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -369,12 +1674,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -388,32 +1691,32 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
       }
     },
     {
-      "id": "c672417c52ba310c74d6",
-      "title": "TV 55\" Xiaomi, 4K UHD QLED, Smart TV, Google TV, Contrôle Vocal, HDR10+, Mode Game Boost 120Hz, Compatible avec Airplay & Google Cast",
-      "url": "https://www.dealabs.com/bons-plans/xiaomi-tv-55-4k-uhd-qled-smart-tv-google-tv-controle-vocal-hdr10-mode-game-boost-120hz-compatible-avec-airplay-google-cast-3489651?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=xiaomi-tv-55-4k-uhd-qled-smart-tv-google-tv-controle-vocal-hdr10-mode-game-boost-120hz-compatible-avec-airplay-google-cast-3489651",
+      "id": "9c6c08f621d338ba934b",
+      "title": "Climatiseur split mobile réversible Midea PortaSplit 12 000 BTU – 3,5 kW, Wi-Fi, froid/chaud, classe A++",
+      "url": "https://www.dealabs.com/bons-plans/midea-climatiseur-split-portable-portasplit-12-000-btu-3489649?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=midea-climatiseur-split-portable-portasplit-12-000-btu-3489649",
       "source": "Dealabs · high-tech",
       "sourceId": "dealabs-tech",
-      "merchant": "Amazon",
+      "merchant": "Solarchoc",
       "category": "High-Tech",
-      "price": 379.99,
+      "price": 939,
       "currency": "EUR",
       "country": "FR",
       "condition": "new",
       "conditionGrade": "new",
       "conditionLabel": "Neuf présumé",
       "conditionWarnings": [],
-      "shipping": null,
+      "shipping": 0,
       "conditionalPrice": null,
-      "publishedAt": "2026-12-19T19:53:48.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "publishedAt": "2026-12-19T19:46:08.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -463,12 +1766,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -482,32 +1783,32 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
       }
     },
     {
-      "id": "9c6c08f621d338ba934b",
-      "title": "Climatiseur split mobile réversible Midea PortaSplit 12 000 BTU – 3,5 kW, Wi-Fi, froid/chaud, classe A++",
-      "url": "https://www.dealabs.com/bons-plans/midea-climatiseur-split-portable-portasplit-12-000-btu-3489649?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=midea-climatiseur-split-portable-portasplit-12-000-btu-3489649",
+      "id": "11bfbd281a98c5a40825",
+      "title": "Sub Sonos Mini (via coupon)",
+      "url": "https://www.dealabs.com/bons-plans/sonos-sub-mini-3489645?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=sonos-sub-mini-3489645",
       "source": "Dealabs · high-tech",
       "sourceId": "dealabs-tech",
-      "merchant": "Solarchoc",
+      "merchant": "Amazon.de",
       "category": "High-Tech",
-      "price": 939,
+      "price": 325.82,
       "currency": "EUR",
       "country": "FR",
       "condition": "new",
       "conditionGrade": "new",
       "conditionLabel": "Neuf présumé",
       "conditionWarnings": [],
-      "shipping": 0,
+      "shipping": null,
       "conditionalPrice": null,
-      "publishedAt": "2026-12-19T19:46:08.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "publishedAt": "2026-12-19T19:44:40.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -557,12 +1858,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -576,22 +1875,22 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
       }
     },
     {
-      "id": "11bfbd281a98c5a40825",
-      "title": "Sub Sonos Mini (via coupon)",
-      "url": "https://www.dealabs.com/bons-plans/sonos-sub-mini-3489645?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=sonos-sub-mini-3489645",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Amazon.de",
-      "category": "High-Tech",
-      "price": 325.82,
+      "id": "f292eca28e0b0b84b6cf",
+      "title": "Halo: Campaign Evolved - Édition Standard sur PS5",
+      "url": "https://www.dealabs.com/bons-plans/halo-campaign-evolved-edition-standard-playstation5-version-physique-telechargement-du-contenu-requis-3489642?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=halo-campaign-evolved-edition-standard-playstation5-version-physique-telechargement-du-contenu-requis-3489642",
+      "source": "Dealabs · consoles et jeux vidéo",
+      "sourceId": "dealabs-gaming",
+      "merchant": "Amazon.es",
+      "category": "Consoles & Jeux vidéo",
+      "price": 39.62,
       "currency": "EUR",
       "country": "FR",
       "condition": "new",
@@ -600,8 +1899,8 @@
       "conditionWarnings": [],
       "shipping": null,
       "conditionalPrice": null,
-      "publishedAt": "2026-12-19T19:44:40.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "publishedAt": "2026-12-19T19:42:36.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -651,12 +1950,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -670,55 +1967,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "f292eca28e0b0b84b6cf",
-      "title": "Halo: Campaign Evolved - Édition Standard sur PS5",
-      "url": "https://www.dealabs.com/bons-plans/halo-campaign-evolved-edition-standard-playstation5-version-physique-telechargement-du-contenu-requis-3489642?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=halo-campaign-evolved-edition-standard-playstation5-version-physique-telechargement-du-contenu-requis-3489642",
-      "source": "Dealabs · consoles et jeux vidéo",
-      "sourceId": "dealabs-gaming",
-      "merchant": "Amazon.es",
-      "category": "Consoles & Jeux vidéo",
-      "price": 39.62,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-19T19:42:36.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
-      "productKey": null,
-      "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -745,12 +1995,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -764,8 +2012,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -790,6 +2038,51 @@
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T19:37:47.000Z",
       "observedAt": "2026-12-19T20:14:55.431Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T20:14:55.431Z",
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "d4b62a32e905876c1079",
+      "title": "Barre de son Sonos Beam 2 Noir",
+      "url": "https://www.dealabs.com/bons-plans/barre-de-son-sonos-beam-2-noir-3489640?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=barre-de-son-sonos-beam-2-noir-3489640",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Boulanger",
+      "category": "High-Tech",
+      "price": 334,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T19:22:50.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -839,12 +2132,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -858,22 +2149,22 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
       }
     },
     {
-      "id": "d4b62a32e905876c1079",
-      "title": "Barre de son Sonos Beam 2 Noir",
-      "url": "https://www.dealabs.com/bons-plans/barre-de-son-sonos-beam-2-noir-3489640?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=barre-de-son-sonos-beam-2-noir-3489640",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Boulanger",
-      "category": "High-Tech",
-      "price": 334,
+      "id": "64108cb0148d482ed682",
+      "title": "Nintendo Paire de manettes Joy-Con pour Switch - Violet / Vert pastel",
+      "url": "https://www.dealabs.com/bons-plans/nintendo-paire-de-manettes-joy-con-pour-switch-violet-vert-pastel-3489639?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=nintendo-paire-de-manettes-joy-con-pour-switch-violet-vert-pastel-3489639",
+      "source": "Dealabs · consoles et jeux vidéo",
+      "sourceId": "dealabs-gaming",
+      "merchant": "JoyBuy",
+      "category": "Consoles & Jeux vidéo",
+      "price": 59.99,
       "currency": "EUR",
       "country": "FR",
       "condition": "new",
@@ -882,8 +2173,8 @@
       "conditionWarnings": [],
       "shipping": null,
       "conditionalPrice": null,
-      "publishedAt": "2026-12-19T19:22:50.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "publishedAt": "2026-12-19T19:22:32.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -933,12 +2224,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -952,22 +2241,22 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
       }
     },
     {
-      "id": "64108cb0148d482ed682",
-      "title": "Nintendo Paire de manettes Joy-Con pour Switch - Violet / Vert pastel",
-      "url": "https://www.dealabs.com/bons-plans/nintendo-paire-de-manettes-joy-con-pour-switch-violet-vert-pastel-3489639?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=nintendo-paire-de-manettes-joy-con-pour-switch-violet-vert-pastel-3489639",
-      "source": "Dealabs · consoles et jeux vidéo",
-      "sourceId": "dealabs-gaming",
-      "merchant": "JoyBuy",
-      "category": "Consoles & Jeux vidéo",
-      "price": 59.99,
+      "id": "d851cca972097ad19f7d",
+      "title": "Passerelle domotique Lidl à 3€ - Lidl de St Priest (69)",
+      "url": "https://www.dealabs.com/bons-plans/passerelle-domotique-lidl-a-3eur-3489635?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=passerelle-domotique-lidl-a-3eur-3489635",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "À vérifier",
+      "category": "High-Tech",
+      "price": 3,
       "currency": "EUR",
       "country": "FR",
       "condition": "new",
@@ -976,8 +2265,8 @@
       "conditionWarnings": [],
       "shipping": null,
       "conditionalPrice": null,
-      "publishedAt": "2026-12-19T19:22:32.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "publishedAt": "2026-12-19T19:13:43.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -1027,12 +2316,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -1046,55 +2333,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "d851cca972097ad19f7d",
-      "title": "Passerelle domotique Lidl à 3€ - Lidl de St Priest (69)",
-      "url": "https://www.dealabs.com/bons-plans/passerelle-domotique-lidl-a-3eur-3489635?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=passerelle-domotique-lidl-a-3eur-3489635",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "À vérifier",
-      "category": "High-Tech",
-      "price": 3,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-19T19:13:43.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
-      "productKey": null,
-      "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -1119,6 +2359,51 @@
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T18:54:56.000Z",
       "observedAt": "2026-12-19T20:14:55.431Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T20:14:55.431Z",
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "6bcd22d0d9f7d7d6d129",
+      "title": "Écran de jeu MSI MAG 274QRFW X32 27\" WQHD - Rapid IPS, 320Hz, 0,5ms, 129% sRGB",
+      "url": "https://www.dealabs.com/bons-plans/msi-mag-274qrfw-x32-27-wqhd-gaming-monitor-3489626?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=msi-mag-274qrfw-x32-27-wqhd-gaming-monitor-3489626",
+      "source": "Dealabs · high-tech",
+      "sourceId": "dealabs-tech",
+      "merchant": "Amazon",
+      "category": "High-Tech",
+      "price": 249.9,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T18:42:48.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -1168,12 +2453,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -1187,55 +2470,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "6bcd22d0d9f7d7d6d129",
-      "title": "Écran de jeu MSI MAG 274QRFW X32 27\" WQHD - Rapid IPS, 320Hz, 0,5ms, 129% sRGB",
-      "url": "https://www.dealabs.com/bons-plans/msi-mag-274qrfw-x32-27-wqhd-gaming-monitor-3489626?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=msi-mag-274qrfw-x32-27-wqhd-gaming-monitor-3489626",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Amazon",
-      "category": "High-Tech",
-      "price": 249.9,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-19T18:42:48.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
-      "productKey": null,
-      "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -1260,6 +2496,51 @@
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T18:42:26.000Z",
       "observedAt": "2026-12-19T20:14:55.431Z",
+      "productKey": null,
+      "firstSeen": "2026-12-19T20:14:55.431Z",
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
+      "analysis": {
+        "status": "unverified",
+        "qualified": false,
+        "comparisonVerified": false,
+        "resale": null,
+        "cost": null,
+        "fees": null,
+        "profit": null,
+        "roi": null,
+        "maximumPurchasePrice": null,
+        "score": null,
+        "liquidity": "Non mesurée",
+        "reasons": [
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
+        ],
+        "evidence": null,
+        "assumptions": []
+      }
+    },
+    {
+      "id": "26edbe7513c7c28552c0",
+      "title": "Captain Tsubasa 2: World Fighters sur Xbox Series X",
+      "url": "https://www.dealabs.com/bons-plans/captain-tsubasa-2-world-fighters-sur-xbox-series-x-3489625?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=captain-tsubasa-2-world-fighters-sur-xbox-series-x-3489625",
+      "source": "Dealabs · consoles et jeux vidéo",
+      "sourceId": "dealabs-gaming",
+      "merchant": "Amazon",
+      "category": "Consoles & Jeux vidéo",
+      "price": 38.79,
+      "currency": "EUR",
+      "country": "FR",
+      "condition": "new",
+      "conditionGrade": "new",
+      "conditionLabel": "Neuf présumé",
+      "conditionWarnings": [],
+      "shipping": null,
+      "conditionalPrice": null,
+      "publishedAt": "2026-12-19T18:41:22.000Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -1309,12 +2590,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -1328,55 +2607,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "26edbe7513c7c28552c0",
-      "title": "Captain Tsubasa 2: World Fighters sur Xbox Series X",
-      "url": "https://www.dealabs.com/bons-plans/captain-tsubasa-2-world-fighters-sur-xbox-series-x-3489625?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=captain-tsubasa-2-world-fighters-sur-xbox-series-x-3489625",
-      "source": "Dealabs · consoles et jeux vidéo",
-      "sourceId": "dealabs-gaming",
-      "merchant": "Amazon",
-      "category": "Consoles & Jeux vidéo",
-      "price": 38.79,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-19T18:41:22.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
-      "productKey": null,
-      "firstSeen": "2026-12-19T20:14:55.431Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -1400,7 +2632,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T18:11:16.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -1447,7 +2679,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T18:07:23.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -1494,7 +2726,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T18:00:16.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -1541,7 +2773,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T17:45:44.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -1588,7 +2820,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T16:57:14.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T20:14:55.431Z",
       "stale": false,
@@ -1725,7 +2957,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T16:33:29.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
       "stale": false,
@@ -1862,7 +3094,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T16:18:30.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
       "stale": false,
@@ -1999,7 +3231,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T16:04:04.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-18T21:55:32.813Z",
       "stale": false,
@@ -2094,12 +3326,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -2113,8 +3343,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -2186,12 +3416,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -2205,8 +3433,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -2278,12 +3506,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -2297,8 +3523,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -2502,7 +3728,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T15:32:29.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
       "stale": false,
@@ -2549,7 +3775,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T15:26:41.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
       "stale": false,
@@ -2599,12 +3825,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -2618,8 +3842,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -2643,7 +3867,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T15:01:21.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
       "stale": false,
@@ -2693,12 +3917,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -2712,8 +3934,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -3058,12 +4280,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -3077,8 +4297,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -4140,7 +5360,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T09:49:39.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T12:03:03.813Z",
       "stale": false,
@@ -4907,7 +6127,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T07:55:17.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T12:03:03.813Z",
       "stale": false,
@@ -4954,7 +6174,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T07:54:11.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T12:03:03.813Z",
       "stale": false,
@@ -8472,7 +9692,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-18T19:18:04.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-18T21:55:32.813Z",
       "stale": false,
@@ -9692,7 +10912,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-18T17:10:25.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-18T17:41:25.865Z",
       "stale": false,
@@ -20720,681 +21940,6 @@
       }
     },
     {
-      "id": "57fb4353d9078a6e660e",
-      "title": "Carte Mémoire Micro SD Express Samsung Nintendo Switch 2 - 256 Go",
-      "url": "https://www.dealabs.com/bons-plans/carte-memoire-micro-sd-express-samsung-nintendo-switch-2-256-go-3487657?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=carte-memoire-micro-sd-express-samsung-nintendo-switch-2-256-go-3487657",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Cdiscount",
-      "category": "High-Tech",
-      "price": 46.99,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T23:01:06.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "ed9f3af8e8bfc18434f0",
-      "title": "Carte Mémoire Micro SD Express Samsung Nintendo Switch 2 - 256 Go",
-      "url": "https://www.dealabs.com/bons-plans/carte-memoire-micro-sd-express-samsung-nintendo-switch-2-256-go-3487657?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=carte-memoire-micro-sd-express-samsung-nintendo-switch-2-256-go-3487657",
-      "source": "Dealabs · toutes les offres",
-      "sourceId": "dealabs",
-      "merchant": "Cdiscount",
-      "category": "High-Tech",
-      "price": 46.99,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T23:01:06.000Z",
-      "observedAt": "2026-12-17T00:55:13.587Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "f525935074781e47d4c2",
-      "title": "Baskets Adidas Originals Superstar II Femme, cuir noir effet crocodile (KH9019)",
-      "url": "https://www.dealabs.com/bons-plans/baskets-adidas-originals-superstar-ii-femme-cuir-noir-effet-crocodile-kh9019-3487655?utm_source=rss&utm_medium=rss&utm_campaign=all&utm_content=baskets-adidas-originals-superstar-ii-femme-cuir-noir-effet-crocodile-kh9019-3487655",
-      "source": "Dealabs · toutes les offres",
-      "sourceId": "dealabs",
-      "merchant": "Adidas",
-      "category": "Mode & Accessoires",
-      "price": 78,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T22:58:00.000Z",
-      "observedAt": "2026-12-17T00:55:13.587Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "3fd57ee7793d21c472c1",
-      "title": "Xenoblade Chronicles 2 sur Nintendo Switch 2",
-      "url": "https://www.dealabs.com/bons-plans/xenoblade-chronicles-2-sur-switch-2-3487646?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=xenoblade-chronicles-2-sur-switch-2-3487646",
-      "source": "Dealabs · consoles et jeux vidéo",
-      "sourceId": "dealabs-gaming",
-      "merchant": "Cdiscount",
-      "category": "Consoles & Jeux vidéo",
-      "price": 46.74,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T22:34:45.000Z",
-      "observedAt": "2026-12-17T00:55:13.587Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "ec5adf5d1f85c1778b32",
-      "title": "Ghost of Yotei sur PS5",
-      "url": "https://www.dealabs.com/bons-plans/ghost-of-yotei-ps5-3487644?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=ghost-of-yotei-ps5-3487644",
-      "source": "Dealabs · consoles et jeux vidéo",
-      "sourceId": "dealabs-gaming",
-      "merchant": "E.Leclerc",
-      "category": "Consoles & Jeux vidéo",
-      "price": 36.94,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T22:32:14.000Z",
-      "observedAt": "2026-12-17T00:55:13.587Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "10f36ec7b2620d966c2f",
-      "title": "Xenoblade Chronicles 3 sur Nintendo Switch 2",
-      "url": "https://www.dealabs.com/bons-plans/xenoblade-chronicles-3-sur-switch-2-3487641?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=xenoblade-chronicles-3-sur-switch-2-3487641",
-      "source": "Dealabs · consoles et jeux vidéo",
-      "sourceId": "dealabs-gaming",
-      "merchant": "Cdiscount",
-      "category": "Consoles & Jeux vidéo",
-      "price": 54.99,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": 0,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T22:22:23.000Z",
-      "observedAt": "2026-12-17T00:55:13.587Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "76169d5ac178d9b124c8",
-      "title": "Tony Hawk's Pro Skater 3 + 4 sur Xbox Series X / Xbox One",
-      "url": "https://www.dealabs.com/bons-plans/xbox-tony-hawks-pro-skater-3-4-edition-standard-xbox-series-x-xbox-one-disque-3487627?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=xbox-tony-hawks-pro-skater-3-4-edition-standard-xbox-series-x-xbox-one-disque-3487627",
-      "source": "Dealabs · consoles et jeux vidéo",
-      "sourceId": "dealabs-gaming",
-      "merchant": "Amazon",
-      "category": "Consoles & Jeux vidéo",
-      "price": 15.01,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T21:55:57.000Z",
-      "observedAt": "2026-12-17T00:55:13.587Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "34149a39178e5f445398",
-      "title": "Boîtier PC SilverStone FLP02 midi tower (Beige | 2x USB-A | 1x USB-C)",
-      "url": "https://www.dealabs.com/bons-plans/silverstone-flp02-boitier-midi-tower-beige-2x-usb-a-1x-usb-c-3487625?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=silverstone-flp02-boitier-midi-tower-beige-2x-usb-a-1x-usb-c-3487625",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Alternate",
-      "category": "High-Tech",
-      "price": 149.9,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T21:54:16.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "e6bafb6be5be54302b41",
-      "title": "Casque Audio Sennheiser Momentum 5 (via Remise au Panier)",
-      "url": "https://www.dealabs.com/bons-plans/sennheiser-momentum-5-3487615?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=sennheiser-momentum-5-3487615",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Amazon.de",
-      "category": "High-Tech",
-      "price": 335.71,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T21:31:49.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "6c24bd83085b8cbe58c5",
-      "title": "Double Dragon Gaiden: Rise of the Dragons sur PS5",
-      "url": "https://www.dealabs.com/bons-plans/double-dragon-gaiden-rise-of-the-dragons-ps5-version-francaise-3487613?utm_source=rss&utm_medium=rss&utm_campaign=group-consoles-jeux-video&utm_content=double-dragon-gaiden-rise-of-the-dragons-ps5-version-francaise-3487613",
-      "source": "Dealabs · consoles et jeux vidéo",
-      "sourceId": "dealabs-gaming",
-      "merchant": "JoyBuy",
-      "category": "Consoles & Jeux vidéo",
-      "price": 12.99,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T21:28:34.000Z",
-      "observedAt": "2026-12-17T00:55:13.587Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "e13ca42911c4c0b438c4",
-      "title": "Récepteur DJI Mic 3",
-      "url": "https://www.dealabs.com/bons-plans/dji-recepteur-mic-3-3487612?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=dji-recepteur-mic-3-3487612",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Amazon",
-      "category": "High-Tech",
-      "price": 61.65,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T21:26:59.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "9e7558e34fc88bd32be9",
-      "title": "Batterie Externe Anker A1383 - 20000 mAh, 87W maximal, 65W sur USB-C, PowerIQ, câble USB-C intégré (Vendeur Tiers)",
-      "url": "https://www.dealabs.com/bons-plans/batterie-externe-anker-a1383-20000-mah-87w-maximal-65w-sur-usb-c-poweriq-cable-usb-c-integre-vendeur-tiers-3487605?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=batterie-externe-anker-a1383-20000-mah-87w-maximal-65w-sur-usb-c-poweriq-cable-usb-c-integre-vendeur-tiers-3487605",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Amazon",
-      "category": "High-Tech",
-      "price": 37.99,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T21:15:01.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "6cc78171d26853ba0dfd",
-      "title": "Souris Logitech G5 Series G502 X",
-      "url": "https://www.dealabs.com/bons-plans/souris-logitech-g5-series-g502-x-3487601?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=souris-logitech-g5-series-g502-x-3487601",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Logitech G",
-      "category": "High-Tech",
-      "price": 59.99,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T21:10:26.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "25016f9221827460efba",
-      "title": "PC portable 14\" Lenovo Yoga Slim 7i Aura Edition 14ILL10 - 14\" OLED, Ultra 5 226V, Arc 130V, 16 Go RAM, SSD 512 Go + Souris et Casque",
-      "url": "https://www.dealabs.com/bons-plans/pc-portable-lenovo-yoga-slim-7i-aura-edition-14ill10-14-oled-ultra-5-226v-arc-130v-16-go-ram-ssd-512-go-souris-et-casque-3487598?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=pc-portable-lenovo-yoga-slim-7i-aura-edition-14ill10-14-oled-ultra-5-226v-arc-130v-16-go-ram-ssd-512-go-souris-et-casque-3487598",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "iBOOD",
-      "category": "High-Tech",
-      "price": 849,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T21:00:58.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "40111fe163e49490a82a",
-      "title": "Kit Watercooling ARGB MSI MAG Coreliquid E360 White",
-      "url": "https://www.dealabs.com/bons-plans/msi-mag-coreliquid-e360-white-kit-watercooling-argb-pour-cpu-intel-amd-large-plaque-froide-en-cuivre-ventilateurs-fdbmystic-light-3487581?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=msi-mag-coreliquid-e360-white-kit-watercooling-argb-pour-cpu-intel-amd-large-plaque-froide-en-cuivre-ventilateurs-fdbmystic-light-3487581",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Amazon",
-      "category": "High-Tech",
-      "price": 73.14,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "new",
-      "conditionGrade": "new",
-      "conditionLabel": "Neuf présumé",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T20:42:49.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
       "id": "642ee5711f7aee51a8da",
       "title": "Reconditionné : Casque Bose QuietComfort Ultra (2e génération) - Noir ou Violet",
       "url": "https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-ultra-2e-generation-remis-a-neuf-3489542?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=casque-bose-quietcomfort-ultra-2e-generation-remis-a-neuf-3489542",
@@ -21412,7 +21957,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T15:49:40.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
       "stale": false,
@@ -21507,12 +22052,10 @@
       "observedAt": "2026-12-19T20:14:55.431Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
-      "stale": false,
-      "exclusions": [],
-      "discovery": {
-        "status": "unsupported",
-        "reason": "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
-      },
+      "stale": true,
+      "exclusions": [
+        "Offre absente du dernier flux : prix et disponibilité à revérifier"
+      ],
       "analysis": {
         "status": "unverified",
         "qualified": false,
@@ -21526,8 +22069,8 @@
         "score": null,
         "liquidity": "Non mesurée",
         "reasons": [
-          "Aucun prix de reprise ni historique de ventes comparable disponible",
-          "Modèle, capacité ou couleur insuffisamment précis, ou famille de produit non encore reconnue automatiquement."
+          "Offre absente du dernier flux : prix et disponibilité à revérifier",
+          "Aucun prix de reprise ni historique de ventes comparable disponible"
         ],
         "evidence": null,
         "assumptions": []
@@ -21551,7 +22094,7 @@
       "shipping": null,
       "conditionalPrice": null,
       "publishedAt": "2026-12-19T11:52:37.000Z",
-      "observedAt": "2026-12-19T20:14:55.431Z",
+      "observedAt": "2026-12-19T23:01:31.009Z",
       "productKey": null,
       "firstSeen": "2026-12-19T16:59:23.301Z",
       "stale": false,
@@ -21849,96 +22392,6 @@
         "evidence": null,
         "assumptions": []
       }
-    },
-    {
-      "id": "39343e5e1da8d359098f",
-      "title": "Occasion: PC Portable 14\" Dell Latitude 3420 - Intel Core i3-11e Gen, 16Go RAM DDR4, 256Go SSD, Windows 11 Home (remarkt.fr)",
-      "url": "https://www.dealabs.com/bons-plans/dell-latitude-3420-intel-core-i3-11e-gen-14-pouces-16go-ram-ddr4-256go-ssd-windows-11-home-3487610?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=dell-latitude-3420-intel-core-i3-11e-gen-14-pouces-16go-ram-ddr4-256go-ssd-windows-11-home-3487610",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "À vérifier",
-      "category": "High-Tech",
-      "price": 169,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "used",
-      "conditionGrade": "unknown",
-      "conditionLabel": "Occasion : état insuffisamment documenté",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T21:22:38.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
-    },
-    {
-      "id": "a2403a214ddfde7e039d",
-      "title": "Reconditionné: Casque Bose QuietComfort Ultra",
-      "url": "https://www.dealabs.com/bons-plans/casque-bose-quietcomfort-ultra-remis-a-neuf-3487591?utm_source=rss&utm_medium=rss&utm_campaign=group-high-tech&utm_content=casque-bose-quietcomfort-ultra-remis-a-neuf-3487591",
-      "source": "Dealabs · high-tech",
-      "sourceId": "dealabs-tech",
-      "merchant": "Bose",
-      "category": "High-Tech",
-      "price": 199.95,
-      "currency": "EUR",
-      "country": "FR",
-      "condition": "used",
-      "conditionGrade": "unknown",
-      "conditionLabel": "Occasion : état insuffisamment documenté",
-      "conditionWarnings": [],
-      "shipping": null,
-      "conditionalPrice": null,
-      "publishedAt": "2026-12-16T20:48:21.000Z",
-      "observedAt": "2026-12-17T07:14:31.613Z",
-      "productKey": null,
-      "firstSeen": "2026-12-17T00:55:13.587Z",
-      "stale": true,
-      "exclusions": [
-        "Offre absente du dernier flux : prix et disponibilité à revérifier"
-      ],
-      "analysis": {
-        "status": "unverified",
-        "qualified": false,
-        "comparisonVerified": false,
-        "resale": null,
-        "cost": null,
-        "fees": null,
-        "profit": null,
-        "roi": null,
-        "maximumPurchasePrice": null,
-        "score": null,
-        "liquidity": "Non mesurée",
-        "reasons": [
-          "Offre absente du dernier flux : prix et disponibilité à revérifier",
-          "Aucun prix de reprise ni historique de ventes comparable disponible"
-        ],
-        "evidence": null,
-        "assumptions": []
-      }
     }
   ],
   "policy": {
@@ -21950,15 +22403,15 @@
     "scope": "France · neuf prioritaire"
   },
   "health": {
-    "state": "coverage_missing",
-    "message": "Aucune offre actuelle couverte par une comparaison de revente vérifiée. Le catalogue de comparaison doit être élargi.",
+    "state": "partial",
+    "message": "Couverture partielle : seules les offres avec comparaison vérifiée peuvent produire une alerte.",
     "exitCode": 0,
     "currentOffers": 52,
-    "comparedOffers": 0,
-    "unverifiedOffers": 52,
+    "comparedOffers": 2,
+    "unverifiedOffers": 50,
     "qualifiedOffers": 0,
     "acquisitionSources": 4,
-    "comparisonSources": 2,
-    "currentReferences": 2
+    "comparisonSources": 5,
+    "currentReferences": 5
   }
 }
